@@ -59,7 +59,7 @@
     "dotenv": "^18.0.9",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2008",
     "pino-pretty": "^13.2.0",
     "prettier": "^3.10.1",
