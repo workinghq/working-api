@@ -1,4 +1,4 @@
-FROM node:26-alpine AS base
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS base
 
 WORKDIR /app
 
@@ -16,7 +16,7 @@ FROM base AS build
 
 RUN npx prisma generate && npm run build && npm prune --omit=dev
 
-FROM node:26-alpine AS prod
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS prod
 
 ENV NODE_ENV=production
 
